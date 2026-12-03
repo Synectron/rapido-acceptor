@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Records the layout of Rapido screens while capture is on. It never taps anything.</string>
+</resources>
